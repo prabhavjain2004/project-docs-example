@@ -6,6 +6,8 @@ A documentation set for a multi-tenant restaurant POS with table QR ordering. It
 
 It is a trimmed, generic version of the structure used on a real project.
 
+**Read the article:** [Documentation Is Architecture: How I Structure Projects for AI Coding Agents](https://www.prabhavjain.tech/under-the-hood/documentation-is-architecture)
+
 ## Read it in this order
 
 1. [CLAUDE.md](CLAUDE.md): what the agent sees first
